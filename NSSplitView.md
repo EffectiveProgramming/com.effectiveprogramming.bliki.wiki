@@ -1,4 +1,4 @@
-### Creation
+### Create
 
 ```ObjectiveC
 CGRect frame = self.view.bounds;
