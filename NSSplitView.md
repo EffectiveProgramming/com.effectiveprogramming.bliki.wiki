@@ -2,14 +2,14 @@
 
 ```ObjectiveC
 CGRect frame = self.view.bounds;
-NSSplitView *_splitView = [[NSSplitView alloc] initWithFrame:frame];
-_splitView.translatesAutoresizingMaskIntoConstraints = YES;
-_splitView.autoresizingMask = NSViewWidthSizable | NSViewHeightSizable;
+NSSplitView *splitView = [[NSSplitView alloc] initWithFrame:frame];
+splitView.translatesAutoresizingMaskIntoConstraints = YES;
+splitView.autoresizingMask = NSViewWidthSizable | NSViewHeightSizable;
 ```
 
 ### Configure
 
 ```ObjectiveC
-_splitView.vertical = YES;
-_splitView.dividerStyle = NSSplitViewDividerStyleThin;
+splitView.vertical = YES;
+splitView.dividerStyle = NSSplitViewDividerStyleThin;
 ```
