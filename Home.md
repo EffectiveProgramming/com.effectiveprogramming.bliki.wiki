@@ -1,4 +1,4 @@
 OSX
 
-* [NSSplitView](nssplitview)
+* [NSSplitView](NSSplitView)
 
